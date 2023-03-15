@@ -1,6 +1,4 @@
-# Welcome to the data-analysis wiki!
-
-I started off in creating a detailed analysis on the world carbon footprint.
+## I started off in creating a detailed analysis on the world carbon footprint.
 
 To begin working on the report, I obtained the data on world greenhouse gases emission, world electricity power uses and world population by the countries from the World Bank group Databank under the database of World Development indicators for the period 1997 to 2021.
 
